@@ -1,0 +1,269 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: SpotifyMixUI,Cirularsp,Arial, Helvetica, sans-serif ;
+}
+header {
+    border: 2px solid red;
+    height: 80px;
+    width: auto;
+    display: flex;
+    /* justify-content: space-between; */
+    
+}
+
+header div{
+    border: 2px solid black;
+    height: 70px;
+    width: 200px;
+    margin-left: 10%;
+    padding-left: 50px;
+    /* justify-content: space-around; */
+}
+
+header div+div{
+    width: 550px;
+    /* list-style: none; */
+    padding-left: 10px;
+
+    
+}
+header ol{
+    width: inherit;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    /* align-content: center; */
+    /* text-align: center; */
+    padding-top: 20px;
+}
+
+ol>li:hover{
+    cursor: pointer;
+    color: blue;
+}
+
+#d1{
+    
+    width: 350px;
+    padding-top: 20px;
+    padding-left: 20px;
+   display: flex;
+   justify-content: space-around;
+   margin-left: 10px;
+   
+}
+#d2{
+    height: 40px;
+    width: 150px;
+    /* display: flex; */
+    font-size: 15px;
+    border-color: blue;
+}
+#d3{
+    height: 40px;
+    width: 150px; 
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+    font-size: 15px;
+    border-color: blue;
+}
+#d2:hover{
+    cursor: pointer;
+    color: rgb(235, 237, 245);
+    background-color: blue;
+}
+#d3:hover{
+     cursor: pointer;
+    color: rgb(233, 235, 243);
+     background-color: blue;
+}
+section{
+    border: 2px solid black;
+    height: 600px;
+    width:auto;
+    background-image: none;
+}
+#logo2{
+    position: absolute;
+    left: -15%;
+}
+#sec2{
+    border: 2px solid red;
+    height: 400px;
+    width: 800px;
+    position: absolute;
+    left: 40%;
+    top: 25%;
+}
+#s2h1{
+    border: 2px solid green;
+    height: 100px;
+    width: 300px;
+    font-size: 30px;
+    /* margin-left: %; */
+}
+#sec2 p{
+    border: 2px solid red;
+    height: 200px;
+    width: 750px;
+    font-size: 30px;
+}
+section button{
+    height: 50px;
+    width: 300px;
+    font-size: larger;
+    background-color: rgb(5, 92, 213);
+    color:aliceblue
+}
+#sec3{
+    border: 2px solid yellow;
+    height: 700px;
+    width: auto;
+    display: flex;
+    gap: 100px;
+}
+#logo3{
+    border: 2px solid green;
+    height: 500px;
+    width: 500px;
+    margin-left: 17%;
+    margin-top: 13%;
+}
+#sec3 div+div{
+    border: 2px solid blue;
+    height: 500px;
+    width: 400px;
+    margin-top: 10%;   
+    font-size: larger; 
+}
+#sec3 #s3p1{
+    border: 2px solid red;
+    height: 100px;
+    width: 350px;
+    font-size: 30px;
+}
+#Sec3 #s3p2{
+    border: 2px solid yellow;
+    height: 100px;
+    width: 350px;
+}
+
+#s4{
+    border: 2px solid blue;
+    height: 400px;
+    width: auto;
+    /* display: flex; */
+}
+
+#s4img{
+    border: 2px solid red;
+    height: 500px;
+    width: 500px;
+    margin-left: 50%;
+    margin-top: -500px;
+}
+
+#s4d1{
+    border: 2px solid red;
+    width: 500px;
+    height: 500px;
+    margin-left: 50px;
+    margin-top: 20px;
+    
+}
+#s4d1 h1{
+    border: 2px solid  green;
+    height: 100px;
+    width: 400px;
+}
+#s4d1 p{
+    border: 2px solid red;
+    height: 100px;
+    width: 400px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#s5{
+    border: 2px solid black;
+    height: 500px;
+    width:auto;
+    display: flex;
+    gap: 5%;
+}
+#s5d1{
+    border: 2px solid yellow;
+    height: 500px;
+    width: 500px;
+    margin-left: 20%;
+}
+#s5d2{
+    border: 2px solid red;
+    height: 300px;
+    width: 400px;
+    margin-top: 20px;
+
+}
+#S5p1{
+    border: 2px solid yellow;
+    font-weight: 500;
+    font-size: 20px;
+    
+}
+#s6{
+    border: 2px solid black;
+    height:700px;
+    width: auto;
+    /* display: flex; */
+}
+#s6 h1{
+    border: 2px solid red;
+    height: 50px; 
+    width:300px;
+    margin-left: 40%;
+}
+
+#s6d1{
+    border: 2px solid black;
+    height: 600px;
+    width: 1500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#s6d1 div{
+    border: 2px solid rgb(14, 14, 143);
+    height: 450px;
+    width: 400px;
+}
+#s6df1 img{
+    height: 220px;
+    width: 350px;
+}
+#s6df1 h1{
+    height: 60px;
+    width: 100%;
+    margin-left: 0px;
+    font-size: 20px;
+}
+#s6df1 p{
+    font-size: 20px;
+}
+#s6dsec img{
+    height: 220px;
+    width: 350px;
+}
+#S6h11{
+  height: 100px;
+  width: 100px;
+  margin-left:0px;
+  font-size: 20px;
+
+}
+#s6dsec p{
+    font-size: 20px;
+}
